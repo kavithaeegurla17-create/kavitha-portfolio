@@ -229,6 +229,34 @@ footer {
 .hero-content h1 {
     color: white;
 }
+  .hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 550px;
+}
+
+.hero .profile {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    border-radius: 0 !important;
+    opacity: 0.30;
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white !important;
+    text-align: center;
+}
+
+.hero-content h1 {
+    color: white !important;
+}
 </style>
 </head>
 
