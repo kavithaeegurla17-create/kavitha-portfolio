@@ -6,6 +6,37 @@
 <title>Eegurla Kavitha | Academic Portfolio</title>
 
 <style>
+  .methodology-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.method-card {
+  background: #f4f7fc;
+  border-left: 4px solid #244b85;
+  padding: 22px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.method-card h3 {
+  color: #244b85;
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.method-card p {
+  color: #333;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .methodology-grid {
+    grid-template-columns: 1fr;
+  }
+}
 * {
   margin: 0;
   padding: 0;
@@ -377,6 +408,45 @@ footer {
     facial micro-expression analysis, vision-based
     physiological signals and adaptive deep neural fusion.
   </p></section>
+    <section id="methodology" class="section">
+  <h2>Proposed Methodology</h2>
+
+  <div class="methodology-grid">
+
+    <div class="method-card">
+      <h3>01. Micro-Expression Feature Extraction</h3>
+      <p>
+        Capture facial micro-expressions, extract Action Units (AUs),
+        and apply CNN-LSTM models to learn spatial and temporal features.
+      </p>
+    </div>
+
+    <div class="method-card">
+      <h3>02. Physiological Signal Extraction</h3>
+      <p>
+        Extract rPPG signals from facial videos, estimate heart rate
+        and physiological variations using deep learning techniques.
+      </p>
+    </div>
+
+    <div class="method-card">
+      <h3>03. Adaptive Deep Neural Fusion</h3>
+      <p>
+        Integrate micro-expression and physiological features using
+        attention-based adaptive fusion for context-aware emotion recognition.
+      </p>
+    </div>
+
+    <div class="method-card">
+      <h3>04. Model Evaluation and Validation</h3>
+      <p>
+        Evaluate the proposed model using benchmark datasets and
+        Accuracy, Precision, Recall, and F1-score.
+      </p>
+    </div>
+
+  </div>
+</section>
 
 <section id="academic-qualifications">
 
